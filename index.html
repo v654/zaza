@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaza — gestionnaire de téléchargements rapide pour Windows</title>
+<meta name="description" content="Zaza accélère vos téléchargements, reprend après une coupure et récupère les vidéos des pages web, de YouTube, TikTok, Facebook et Instagram. Gratuit, pour Windows 10 et 11.">
+<meta property="og:title" content="Zaza — gestionnaire de téléchargements pour Windows">
+<meta property="og:description" content="Téléchargements accélérés, reprise, vidéos des sites web. Gratuit.">
+<meta property="og:image" content="img/zaza.png">
+<link rel="icon" href="img/zaza.png">
+<style>
+:root{--a:#7C3AED;--ad:#5B21B6;--al:#EDE9FE;--bg:#FAF8FF;--t:#1F1B2E;--m:#5B5670;--line:#E4DDF7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--t);background:var(--bg)}
+a{color:var(--ad)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(250,248,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--t);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+nav .links{margin-left:auto;display:flex;gap:20px}
+nav .links a{color:var(--m);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--a)}
+.hero{padding:72px 0 40px;text-align:center}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}
+.hero h1 span{color:var(--a)}
+.hero p.lead{font-size:19px;color:var(--m);max-width:680px;margin:0 auto 32px}
+.dl{display:inline-flex;flex-direction:column;align-items:center;gap:2px;background:var(--a);color:#fff;text-decoration:none;
+    padding:16px 34px;border-radius:14px;font-weight:700;font-size:19px;box-shadow:0 10px 30px rgba(124,58,237,.35)}
+.dl small{font-weight:400;font-size:13px;opacity:.85}
+.dl:hover{background:var(--ad)}
+.meta{margin-top:14px;font-size:13px;color:var(--m)}
+.meta code{font-size:11px;word-break:break-all;background:var(--al);padding:2px 6px;border-radius:6px}
+.shot{margin:48px auto 0;max-width:1000px;border-radius:14px;overflow:hidden;border:1px solid var(--line);
+      box-shadow:0 24px 60px rgba(31,27,46,.18)}
+.shot img{display:block;width:100%;height:auto}
+section{padding:64px 0}
+h2{font-size:32px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--m);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card .ico{font-size:26px;width:48px;height:48px;display:grid;place-items:center;background:var(--al);border-radius:12px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--m);font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.side{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 14px 40px rgba(31,27,46,.14)}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;
+  background:var(--a);color:#fff;display:grid;place-items:center;font-weight:700}
+ol.steps b{display:block}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+.alt details{background:var(--bg)}
+summary{cursor:pointer;font-weight:600}
+details ul{margin:10px 0 0;padding-left:20px;color:var(--m)}
+details p{margin:10px 0 0;color:var(--m)}
+.new{font-size:12px;background:var(--a);color:#fff;border-radius:20px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+.sites{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+.sites span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:6px 16px;font-size:14px}
+footer{padding:36px 0 48px;color:var(--m);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.cta{text-align:center;background:linear-gradient(135deg,#7C3AED,#5B21B6);color:#fff;border-radius:20px;padding:48px 24px}
+.cta h2{color:#fff}
+.cta .dl{background:#fff;color:var(--ad);box-shadow:none}
+@media (max-width:760px){.split{grid-template-columns:1fr}nav .links a:not(.go){display:none}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="img/zaza.png" alt="" width="32" height="32">zaza</a>
+  <div class="links">
+    <a href="#fonctions">Fonctions</a><a href="#installer">Installer</a>
+    <a href="#nouveautes">Nouveautés</a><a href="#faq">Questions</a>
+    <a class="go" href="https://github.com/v654/zaza/releases/download/v1.6.0/Zaza-Setup-1.6.0.exe">Télécharger</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Téléchargez <span>plus vite</span>,<br>reprenez quand vous voulez.</h1>
+  <p class="lead">Zaza est un gestionnaire de téléchargements gratuit pour Windows. Il accélère vos fichiers,
+  reprend après une coupure et récupère les vidéos des pages web, de YouTube, TikTok, Facebook et Instagram.</p>
+  <a class="dl" href="https://github.com/v654/zaza/releases/download/v1.6.0/Zaza-Setup-1.6.0.exe">⬇ Télécharger Zaza 1.6.0<small>Windows 10 et 11 · 132 Mo · gratuit</small></a>
+  <div class="meta">Publiée le 10/12/2026 · se met à jour automatiquement ensuite<br>
+  SHA-256 : <code>7ec3c7baf3b5ef4fadcec77eb955e600dfb2644865562527673c3417019ffa61</code></div>
+  <figure class="shot"><img src="img/capture-zaza.png" width="1180" height="571" alt="Fenêtre principale de Zaza : liste des téléchargements et catégories"></figure>
+</div></header>
+
+<section id="fonctions"><div class="wrap">
+  <h2>Tout ce qu'il faut, rien de plus</h2>
+  <p class="sub">Léger, en français, sans publicité ni compte à créer.</p>
+  <div class="grid"><div class="card"><div class="ico">⚡</div><h3>Jusqu&#x27;à 32 connexions</h3><p>Chaque fichier est découpé en morceaux téléchargés en parallèle : beaucoup plus rapide que le navigateur.</p></div>
+<div class="card"><div class="ico">⏯</div><h3>Pause et reprise</h3><p>Coupure réseau, PC éteint : le téléchargement reprend là où il s&#x27;était arrêté, sans tout recommencer.</p></div>
+<div class="card"><div class="ico">🎬</div><h3>Vidéos des pages web</h3><p>Un bouton « Télécharger cette vidéo » apparaît sur les lecteurs vidéo, y compris les flux HLS (.m3u8).</p></div>
+<div class="card"><div class="ico">▶</div><h3>YouTube, TikTok, Facebook, Instagram</h3><p>Choix de la qualité jusqu&#x27;à la 4K ou audio seul ; image et son assemblés en MP4 lisible partout.</p></div>
+<div class="card"><div class="ico">📥</div><h3>Toutes les vidéos d&#x27;une page</h3><p>Une page, un site entier, une playlist ou une chaîne : cochez ce que vous voulez et téléchargez tout d&#x27;un coup.</p></div>
+<div class="card"><div class="ico">🧩</div><h3>Intégration au navigateur</h3><p>Chrome, Edge et Brave : Zaza capture automatiquement les téléchargements à votre place.</p></div>
+<div class="card"><div class="ico">🐢</div><h3>Limiteur de vitesse</h3><p>Gardez de la bande passante pour le reste de la maison pendant les gros téléchargements.</p></div>
+<div class="card"><div class="ico">🔄</div><h3>Mises à jour automatiques</h3><p>Zaza se met à jour tout seul : téléchargement, vérification de la signature, installation et redémarrage.</p></div></div>
+  <div class="sites" aria-label="Sites vidéo pris en charge">
+    <span>YouTube</span><span>TikTok</span><span>Facebook</span><span>Instagram</span>
+    <span>Vimeo</span><span>Dailymotion</span><span>Lecteurs HLS</span><span>Fichiers MP4, WebM…</span>
+  </div>
+</div></section>
+
+<section id="installer" class="alt"><div class="wrap split">
+  <div>
+    <h2>Installation en 1 minute</h2>
+    <p class="sub">Aucun droit administrateur nécessaire.</p>
+    <ol class="steps">
+      <li><b>Téléchargez et ouvrez le setup</b>L'écran de chargement violet apparaît quelques secondes.</li>
+      <li><b>Si Windows affiche « Windows a protégé votre ordinateur »</b>Cliquez sur « Informations complémentaires » puis « Exécuter quand même ».</li>
+      <li><b>Cliquez sur « Installer »</b>Zaza se lance et propose de s'intégrer à votre navigateur.</li>
+      <li><b>Ajoutez l'extension (Chrome, Edge, Brave)</b>L'assistant vous guide : Zaza capture alors vos téléchargements et vos vidéos.</li>
+    </ol>
+  </div>
+  <div><img class="side" src="img/capture-telechargement.png" width="600" height="481" alt="Fenêtre de progression d'un téléchargement"></div>
+</div></section>
+
+<section id="nouveautes"><div class="wrap">
+  <h2>Nouveautés</h2>
+  <p class="sub">Chaque amélioration arrive sous forme de mise à jour automatique.</p>
+  <details open><summary>Version 1.6.0 <span class=new>actuelle</span></summary><ul><li>Nouveau : mises à jour automatiques. Zaza vérifie au démarrage puis toutes les 6 heures s&#x27;il existe une nouvelle version, la télécharge, vérifie sa signature numérique et l&#x27;installe, puis redémarre en gardant vos réglages et votre liste.</li><li>Aide → « Rechercher des mises à jour… » pour vérifier tout de suite ; option dans les Paramètres pour désactiver la recherche automatique.</li><li>Zaza a son site web : https://v654.github.io/zaza/ (Aide → « Site web de Zaza »).</li><li>Liste des téléchargements : la colonne « Nom » occupe toute la place libre, toutes les colonnes sont visibles dans la fenêtre par défaut.</li></ul></details>
+<details><summary>Version 1.5.0</summary><ul><li>Nouveau : vidéos TikTok, Facebook (vidéos, Reels, Watch) et Instagram (Reels, publications) : bouton Zaza sur la vidéo, même dans le fil d&#x27;actualité, ou adresse collée dans « Ajouter une URL ».</li><li>Instagram (et certaines vidéos Facebook) demandent d&#x27;être connecté : passez par le bouton Zaza dans votre navigateur, qui transmet votre connexion à Zaza.</li><li>Profils TikTok / Instagram : « Toutes les vidéos de la page » récupère les vidéos affichées.</li><li>Vidéos verticales (TikTok, Reels) : la qualité affichée est la vraie (1080p et non 1920p), et le format H.264 lisible partout est choisi en priorité.</li><li>Fenêtres flexibles : toutes s&#x27;agrandissent, se réduisent et ne dépassent jamais de l&#x27;écran ; la barre d&#x27;outils passe sur deux lignes si la fenêtre est étroite, les boutons restent visibles.</li><li>Zaza retient la taille et la position de sa fenêtre (et le plein écran) d&#x27;un lancement à l&#x27;autre.</li><li>Correction : la fenêtre « Téléchargement terminé » s&#x27;affiche aussi pour les fichiers très rapides.</li></ul></details>
+<details><summary>Version 1.4.0</summary><ul><li>Nouveau : « Toutes les vidéos d&#x27;une page » (Ctrl+G) récupère toutes les vidéos d&#x27;une page, d&#x27;un site entier (pages liées), d&#x27;une playlist ou d&#x27;une chaîne YouTube, à cocher puis télécharger d&#x27;un coup, dans la qualité choisie.</li><li>Fenêtre de téléchargement : chaque téléchargement ouvre sa fenêtre avec progression, vitesse, temps restant, état de chaque connexion, Pause / Reprendre / Annuler.</li><li>Limiteur de vitesse (128 Ko/s à 10 Mo/s) pour garder de la bande passante.</li><li>Interface revue : recherche, compteurs par catégorie, tri des colonnes, filtre « Vidéos en ligne », icônes, lignes alternées.</li><li>Ajouter une liste d&#x27;adresses en une fois, et « Retélécharger » dans le menu clic droit.</li><li>Extension : « Toutes les vidéos de la page / toute la playlist » dans le bouton Zaza et le menu clic droit (pensez à recharger l&#x27;extension).</li></ul></details>
+<details><summary>Version 1.3.0</summary><ul><li>ffmpeg est inclus : la HD et la 4K des vidéos en ligne fonctionnent sur tous les PC.</li><li>Mises à jour : le programme d&#x27;installation détecte Zaza déjà installé et le met à jour en conservant vos réglages et vos téléchargements.</li><li>Fenêtre « Nouveautés » après chaque mise à jour (aussi dans le menu Aide).</li><li>Zaza vous rappelle de recharger l&#x27;extension du navigateur quand elle a changé.</li></ul></details>
+<details><summary>Version 1.2.0</summary><ul><li>Téléchargement des vidéos YouTube, Vimeo et Dailymotion avec choix de la qualité (144p à 4K, ou audio seul).</li><li>Bouton « Télécharger cette vidéo » sur les pages YouTube.</li></ul></details>
+<details><summary>Version 1.1.0</summary><ul><li>Programme d&#x27;installation, intégration au navigateur proposée au premier lancement.</li><li>Détection des vidéos des pages web (fichiers vidéo et flux HLS).</li><li>Fenêtres « Nouveau téléchargement » et « Téléchargement terminé ».</li></ul></details>
+<details><summary>Version 1.0.0</summary><ul><li>Première version : téléchargements accélérés multi-connexions, pause et reprise.</li></ul></details>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <h2>Questions fréquentes</h2>
+  <p class="sub">&nbsp;</p>
+  <details><summary>Windows affiche « Windows a protégé votre ordinateur »</summary><p>Le setup de Zaza n&#x27;est pas encore signé par un certificat payant. Cliquez sur « Informations complémentaires » puis « Exécuter quand même ». Vous pouvez vérifier que le fichier est bien l&#x27;original grâce à son empreinte SHA-256 indiquée sous le bouton de téléchargement.</p></details>
+<details><summary>Comment ajouter l&#x27;extension au navigateur ?</summary><p>Au premier lancement, Zaza propose « Intégrer Zaza au navigateur » et vous guide en trois clics (mode développeur, « Charger l&#x27;extension non empaquetée », coller le chemin déjà copié).</p></details>
+<details><summary>Comment fonctionnent les mises à jour ?</summary><p>Zaza vérifie au démarrage puis toutes les 6 heures s&#x27;il existe une nouvelle version. Il la télécharge, vérifie sa signature numérique et son empreinte, puis l&#x27;installe et redémarre, en gardant vos réglages et votre liste. Désactivable dans Options → Paramètres.</p></details>
+<details><summary>Instagram refuse le téléchargement</summary><p>Instagram exige d&#x27;être connecté. Ouvrez la vidéo dans votre navigateur (connecté à Instagram) et utilisez le bouton Zaza affiché sur la vidéo : il transmet votre connexion à Zaza.</p></details>
+<details><summary>Faut-il des droits administrateur ?</summary><p>Non. Zaza s&#x27;installe pour votre compte uniquement (dans %LOCALAPPDATA%\Programs\Zaza) et se désinstalle depuis « Applications installées » de Windows.</p></details>
+<details><summary>Zaza contourne-t-il les protections ?</summary><p>Non. Les vidéos protégées par DRM, les flux chiffrés et les diffusions en direct ne sont pas pris en charge. Téléchargez uniquement ce que vous avez le droit de conserver.</p></details>
+</div></section>
+
+<section><div class="wrap">
+  <div class="cta">
+    <h2>Prêt à télécharger plus vite ?</h2>
+    <p>Gratuit, pour Windows 10 et 11.</p>
+    <a class="dl" href="https://github.com/v654/zaza/releases/download/v1.6.0/Zaza-Setup-1.6.0.exe">⬇ Télécharger Zaza 1.6.0<small>132 Mo</small></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>© 2026 Zaza · <a href="https://github.com/v654/zaza/releases">Toutes les versions</a> · <a href="latest.json">latest.json</a></div>
+  <div>Zaza inclut <a href="https://www.gyan.dev/ffmpeg/builds/">ffmpeg</a> (licence GPL, <a href="https://github.com/FFmpeg/FFmpeg">code source</a>) et
+  utilise la bibliothèque libre yt-dlp (Unlicense).<br>Téléchargez uniquement des contenus que vous avez le droit
+  de conserver ; les contenus protégés (DRM) ne sont pas pris en charge.</div>
+</div></footer>
+</body>
+</html>
