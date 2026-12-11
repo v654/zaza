@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité — Zaza</title>
+<link rel="icon" href="img/zaza.png">
+<style>
+body{margin:0;font:16px/1.65 "Segoe UI",system-ui,sans-serif;color:#1F1B2E;background:#FAF8FF}
+main{max-width:760px;margin:0 auto;padding:40px 24px 64px}
+h1{font-size:32px;margin:0 0 4px} h2{font-size:20px;margin:32px 0 8px}
+p,li{color:#3F3A52} a{color:#5B21B6} .date{color:#6B6680;font-size:14px}
+</style>
+</head>
+<body><main>
+<p><a href="./">← Zaza</a></p>
+<h1>Politique de confidentialité</h1>
+<p class="date">Logiciel Zaza et extension « Zaza — Gestionnaire de téléchargements » · mise à jour le 11/12/2026</p>
+
+<h2>En bref</h2>
+<p>Zaza ne collecte aucune donnée personnelle. Rien n'est envoyé à l'éditeur ni à des tiers :
+pas de compte, pas de publicité, pas de statistiques d'utilisation, pas de pistage.</p>
+
+<h2>Ce que fait l'extension</h2>
+<p>L'extension sert uniquement à transmettre vos téléchargements au logiciel Zaza installé sur
+<strong>votre propre ordinateur</strong>, par la messagerie native du navigateur (« native messaging »).
+Elle ne communique avec aucun serveur.</p>
+<ul>
+<li><strong>Adresses des téléchargements et des vidéos</strong> : quand vous lancez un téléchargement ou
+cliquez sur le bouton Zaza, l'adresse du fichier, celle de la page et le nom proposé sont envoyés à Zaza
+sur votre ordinateur pour qu'il effectue le téléchargement.</li>
+<li><strong>Cookies du site concerné</strong> : avec chaque téléchargement transmis, les cookies du site
+d'où vient le fichier sont envoyés à Zaza, sur votre ordinateur uniquement, car beaucoup de sites
+n'autorisent un téléchargement qu'à un visiteur connecté. Zaza les utilise pour ce téléchargement ;
+l'extension ne les conserve pas et ne les envoie nulle part ailleurs.</li>
+<li><strong>Détection des vidéos</strong> : l'extension repère les fichiers vidéo chargés par la page
+afin d'afficher le bouton « Télécharger cette vidéo ». Cette liste reste dans le navigateur et est
+effacée à la fermeture de l'onglet.</li>
+<li><strong>Réglage local</strong> : l'état activé ou désactivé de la capture est enregistré dans le
+navigateur.</li>
+</ul>
+
+<h2>Ce que fait le logiciel Zaza</h2>
+<ul>
+<li>Il télécharge les fichiers que vous demandez, directement depuis les sites concernés, et les
+enregistre dans le dossier que vous choisissez.</li>
+<li>Vos réglages et la liste de vos téléchargements restent sur votre ordinateur
+(dossier %APPDATA%\Zaza).</li>
+<li>Pour les mises à jour, il lit le fichier public
+<a href="latest.json">latest.json</a> sur ce site et télécharge les nouvelles versions depuis
+<a href="https://github.com/v654/zaza/releases">GitHub</a>. Ces requêtes ne contiennent aucune donnée personnelle ; comme
+toute visite d'un site, GitHub reçoit votre adresse IP. La recherche automatique se désactive dans
+Options → Paramètres.</li>
+</ul>
+
+<h2>Vos droits</h2>
+<p>Comme aucune donnée n'est collectée par l'éditeur, il n'y a rien à consulter ni à supprimer de notre
+côté. Désinstaller Zaza (Paramètres Windows → Applications) et retirer l'extension supprime tout ;
+la désinstallation propose aussi d'effacer vos réglages.</p>
+
+<h2>Contact</h2>
+<p>Pour toute question : <a href="https://github.com/v654/zaza/issues">https://github.com/v654/zaza/issues</a></p>
+</main></body>
+</html>
