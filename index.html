@@ -74,7 +74,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div class="links">
     <a href="#fonctions">Fonctions</a><a href="#installer">Installer</a>
     <a href="#nouveautes">Nouveautés</a><a href="#faq">Questions</a>
-    <a class="go" href="https://github.com/v654/zaza/releases/download/v1.7.0/Zaza-Setup-1.7.0.exe">Télécharger</a>
+    <a class="go" href="https://github.com/v654/zaza/releases/download/v1.7.1/Zaza-Setup-1.7.1.exe">Télécharger</a>
   </div>
 </div></nav>
 
@@ -82,9 +82,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <h1>Téléchargez <span>plus vite</span>,<br>reprenez quand vous voulez.</h1>
   <p class="lead">Zaza est un gestionnaire de téléchargements gratuit pour Windows. Il accélère vos fichiers,
   reprend après une coupure et récupère les vidéos des pages web, de YouTube, TikTok, Facebook et Instagram.</p>
-  <a class="dl" href="https://github.com/v654/zaza/releases/download/v1.7.0/Zaza-Setup-1.7.0.exe">⬇ Télécharger Zaza 1.7.0<small>Windows 10 et 11 · 132 Mo · gratuit</small></a>
+  <a class="dl" href="https://github.com/v654/zaza/releases/download/v1.7.1/Zaza-Setup-1.7.1.exe">⬇ Télécharger Zaza 1.7.1<small>Windows 10 et 11 · 132 Mo · gratuit</small></a>
   <div class="meta">Publiée le 11/12/2026 · se met à jour automatiquement ensuite<br>
-  SHA-256 : <code>08b95e67521b7929497529d7f32ebc95ac1c74542976da383d5787c4b3c4363e</code></div>
+  SHA-256 : <code>ea5c7c020d5e3a15ce3f74ec62468964400fea2d4b7df61638b0b3fdbd159249</code></div>
   <figure class="shot"><img src="img/capture-zaza.png" width="1180" height="571" alt="Fenêtre principale de Zaza : liste des téléchargements et catégories"></figure>
 </div></header>
 
@@ -122,7 +122,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <section id="nouveautes"><div class="wrap">
   <h2>Nouveautés</h2>
   <p class="sub">Chaque amélioration arrive sous forme de mise à jour automatique.</p>
-  <details open><summary>Version 1.7.0 <span class=new>actuelle</span></summary><ul><li>Nouveau : l&#x27;extension Zaza arrive dans la boutique Microsoft Edge Add-ons. Options → « Intégration au navigateur » → « Ajouter à Microsoft Edge (boutique, 1 clic) » : plus besoin du mode développeur, et l&#x27;extension se met à jour toute seule.</li><li>Si l&#x27;ancienne extension (mode développeur) reste installée à côté de celle de la boutique, un même téléchargement n&#x27;est pris qu&#x27;une fois ; vous pouvez retirer l&#x27;ancienne.</li><li>La version de la boutique ne s&#x27;affiche pas sur YouTube (règles des boutiques) : pour YouTube, collez l&#x27;adresse de la vidéo dans Zaza (« Ajouter une URL »).</li><li>Le site de Zaza a sa page « Confidentialité ».</li></ul></details>
+  <details open><summary>Version 1.7.1 <span class=new>actuelle</span></summary><ul><li>Correction : sur certains PC, la mise à jour automatique échouait avec l&#x27;erreur « CERTIFICATE_VERIFY_FAILED » (Windows ne connaissait pas encore l&#x27;autorité de certificats de GitHub). Zaza utilise désormais en plus sa propre liste d&#x27;autorités à jour, pour les mises à jour comme pour vos téléchargements.</li><li>Si une mise à jour ne peut pas être téléchargée, Zaza propose d&#x27;ouvrir son site pour récupérer le setup.</li></ul></details>
+<details><summary>Version 1.7.0</summary><ul><li>Nouveau : l&#x27;extension Zaza arrive dans la boutique Microsoft Edge Add-ons. Options → « Intégration au navigateur » → « Ajouter à Microsoft Edge (boutique, 1 clic) » : plus besoin du mode développeur, et l&#x27;extension se met à jour toute seule.</li><li>Si l&#x27;ancienne extension (mode développeur) reste installée à côté de celle de la boutique, un même téléchargement n&#x27;est pris qu&#x27;une fois ; vous pouvez retirer l&#x27;ancienne.</li><li>La version de la boutique ne s&#x27;affiche pas sur YouTube (règles des boutiques) : pour YouTube, collez l&#x27;adresse de la vidéo dans Zaza (« Ajouter une URL »).</li><li>Le site de Zaza a sa page « Confidentialité ».</li></ul></details>
 <details><summary>Version 1.6.0</summary><ul><li>Nouveau : mises à jour automatiques. Zaza vérifie au démarrage puis toutes les 6 heures s&#x27;il existe une nouvelle version, la télécharge, vérifie sa signature numérique et l&#x27;installe, puis redémarre en gardant vos réglages et votre liste.</li><li>Aide → « Rechercher des mises à jour… » pour vérifier tout de suite ; option dans les Paramètres pour désactiver la recherche automatique.</li><li>Zaza a son site web : https://v654.github.io/zaza/ (Aide → « Site web de Zaza »).</li><li>Liste des téléchargements : la colonne « Nom » occupe toute la place libre, toutes les colonnes sont visibles dans la fenêtre par défaut.</li></ul></details>
 <details><summary>Version 1.5.0</summary><ul><li>Nouveau : vidéos TikTok, Facebook (vidéos, Reels, Watch) et Instagram (Reels, publications) : bouton Zaza sur la vidéo, même dans le fil d&#x27;actualité, ou adresse collée dans « Ajouter une URL ».</li><li>Instagram (et certaines vidéos Facebook) demandent d&#x27;être connecté : passez par le bouton Zaza dans votre navigateur, qui transmet votre connexion à Zaza.</li><li>Profils TikTok / Instagram : « Toutes les vidéos de la page » récupère les vidéos affichées.</li><li>Vidéos verticales (TikTok, Reels) : la qualité affichée est la vraie (1080p et non 1920p), et le format H.264 lisible partout est choisi en priorité.</li><li>Fenêtres flexibles : toutes s&#x27;agrandissent, se réduisent et ne dépassent jamais de l&#x27;écran ; la barre d&#x27;outils passe sur deux lignes si la fenêtre est étroite, les boutons restent visibles.</li><li>Zaza retient la taille et la position de sa fenêtre (et le plein écran) d&#x27;un lancement à l&#x27;autre.</li><li>Correction : la fenêtre « Téléchargement terminé » s&#x27;affiche aussi pour les fichiers très rapides.</li></ul></details>
 <details><summary>Version 1.4.0</summary><ul><li>Nouveau : « Toutes les vidéos d&#x27;une page » (Ctrl+G) récupère toutes les vidéos d&#x27;une page, d&#x27;un site entier (pages liées), d&#x27;une playlist ou d&#x27;une chaîne YouTube, à cocher puis télécharger d&#x27;un coup, dans la qualité choisie.</li><li>Fenêtre de téléchargement : chaque téléchargement ouvre sa fenêtre avec progression, vitesse, temps restant, état de chaque connexion, Pause / Reprendre / Annuler.</li><li>Limiteur de vitesse (128 Ko/s à 10 Mo/s) pour garder de la bande passante.</li><li>Interface revue : recherche, compteurs par catégorie, tri des colonnes, filtre « Vidéos en ligne », icônes, lignes alternées.</li><li>Ajouter une liste d&#x27;adresses en une fois, et « Retélécharger » dans le menu clic droit.</li><li>Extension : « Toutes les vidéos de la page / toute la playlist » dans le bouton Zaza et le menu clic droit (pensez à recharger l&#x27;extension).</li></ul></details>
@@ -147,7 +148,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div class="cta">
     <h2>Prêt à télécharger plus vite ?</h2>
     <p>Gratuit, pour Windows 10 et 11.</p>
-    <a class="dl" href="https://github.com/v654/zaza/releases/download/v1.7.0/Zaza-Setup-1.7.0.exe">⬇ Télécharger Zaza 1.7.0<small>132 Mo</small></a>
+    <a class="dl" href="https://github.com/v654/zaza/releases/download/v1.7.1/Zaza-Setup-1.7.1.exe">⬇ Télécharger Zaza 1.7.1<small>132 Mo</small></a>
   </div>
 </div></section>
 
